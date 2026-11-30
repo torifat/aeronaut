@@ -126,7 +126,8 @@
     {
         "iconName": ":alfred:",
         "appNames": [
-            "Alfred"
+            "Alfred",
+            "Alfred Preferences"
         ]
     },
     {
@@ -139,6 +140,12 @@
         "iconName": ":amnezia_vpn:",
         "appNames": [
             "AmneziaVPN"
+        ]
+    },
+    {
+        "iconName": ":amp:",
+        "appNames": [
+            "Amp"
         ]
     },
     {
@@ -227,13 +234,20 @@
     {
         "iconName": ":apple_tv:",
         "appNames": [
-            "TV"
+            "TV",
+            "Videos"
         ]
     },
     {
         "iconName": ":arc:",
         "appNames": [
             "Arc"
+        ]
+    },
+    {
+        "iconName": ":ardia:",
+        "appNames": [
+            "Ardia"
         ]
     },
     {
@@ -530,6 +544,12 @@
         ]
     },
     {
+        "iconName": ":caido:",
+        "appNames": [
+            "Caido"
+        ]
+    },
+    {
         "iconName": ":calculator:",
         "appNames": [
             "Calculator",
@@ -559,6 +579,12 @@
         "appNames": [
             "calibre",
             "E-book Viewer"
+        ]
+    },
+    {
+        "iconName": ":canary_mail:",
+        "appNames": [
+            "Canary Mail"
         ]
     },
     {
@@ -997,6 +1023,12 @@
         ]
     },
     {
+        "iconName": ":dove:",
+        "appNames": [
+            "Dove"
+        ]
+    },
+    {
         "iconName": ":downie:",
         "appNames": [
             "Downie 4"
@@ -1324,7 +1356,8 @@
             "Systemeinstellungen",
             "System­einstellungen",
             "Системні параметри",
-            "Системные настройки"
+            "Системные настройки",
+            "Réglages Système"
         ]
     },
     {
@@ -1356,8 +1389,13 @@
         "iconName": ":github:",
         "appNames": [
             "GitHub Desktop",
-            "GitHub Copilot",
             "GitHub"
+        ]
+    },
+    {
+        "iconName": ":github_copilot:",
+        "appNames": [
+            "GitHub Copilot"
         ]
     },
     {
@@ -1499,9 +1537,21 @@
         ]
     },
     {
+        "iconName": ":hex:",
+        "appNames": [
+            "Hex"
+        ]
+    },
+    {
         "iconName": ":hex_fiend:",
         "appNames": [
             "Hex Fiend"
+        ]
+    },
+    {
+        "iconName": ":hey:",
+        "appNames": [
+            "HEY"
         ]
     },
     {
@@ -1852,10 +1902,22 @@
         ]
     },
     {
+        "iconName": ":kofeflow:",
+        "appNames": [
+            "KofeFlow"
+        ]
+    },
+    {
         "iconName": ":krita:",
         "appNames": [
             "Krita",
             "krita"
+        ]
+    },
+    {
+        "iconName": ":ladybird:",
+        "appNames": [
+            "Ladybird"
         ]
     },
     {
@@ -2021,18 +2083,18 @@
     {
         "iconName": ":mail:",
         "appNames": [
-            "Canary Mail",
-            "HEY",
             "Mail",
-            "Mailspring",
             "MailMate",
-            "Superhuman",
-            "Spark",
-            "Spark Mail",
             "邮件",
             "メール",
             "Пошта",
             "Почта"
+        ]
+    },
+    {
+        "iconName": ":mailspring:",
+        "appNames": [
+            "Mailspring"
         ]
     },
     {
@@ -2076,6 +2138,12 @@
         "iconName": ":marta:",
         "appNames": [
             "Marta"
+        ]
+    },
+    {
+        "iconName": ":mastodon:",
+        "appNames": [
+            "Mastodon"
         ]
     },
     {
@@ -2155,6 +2223,12 @@
         ]
     },
     {
+        "iconName": ":microsoft_copilot:",
+        "appNames": [
+            "Microsoft 365 Copilot"
+        ]
+    },
+    {
         "iconName": ":microsoft_edge:",
         "appNames": [
             "Microsoft Edge"
@@ -2220,6 +2294,12 @@
         "appNames": [
             "Minecraft",
             "Minecraft Launcher"
+        ]
+    },
+    {
+        "iconName": ":miniflux:",
+        "appNames": [
+            "Miniflux"
         ]
     },
     {
@@ -2417,6 +2497,12 @@
         ]
     },
     {
+        "iconName": ":nod:",
+        "appNames": [
+            "Nod"
+        ]
+    },
+    {
         "iconName": ":noodl:",
         "appNames": [
             "Noodl",
@@ -2469,6 +2555,12 @@
         "appNames": [
             "Numbers",
             "Numbers 表格"
+        ]
+    },
+    {
+        "iconName": ":nuvio:",
+        "appNames": [
+            "Nuvio"
         ]
     },
     {
@@ -2585,7 +2677,8 @@
         "iconName": ":opencode:",
         "appNames": [
             "opencode",
-            "OpenCode"
+            "OpenCode",
+            "OpenCode (Rune)"
         ]
     },
     {
@@ -2768,6 +2861,12 @@
         ]
     },
     {
+        "iconName": ":phanpy:",
+        "appNames": [
+            "Phanpy"
+        ]
+    },
+    {
         "iconName": ":phi_browser:",
         "appNames": [
             "Phi",
@@ -2873,6 +2972,12 @@
             "播客",
             "Подкасти",
             "Подкасты"
+        ]
+    },
+    {
+        "iconName": ":podman_desktop:",
+        "appNames": [
+            "Podman Desktop"
         ]
     },
     {
@@ -3089,6 +3194,12 @@
         "iconName": ":raindrop_io:",
         "appNames": [
             "Raindrop.io"
+        ]
+    },
+    {
+        "iconName": ":rascal:",
+        "appNames": [
+            "Rascal"
         ]
     },
     {
@@ -3367,6 +3478,12 @@
         ]
     },
     {
+        "iconName": ":silverbullet:",
+        "appNames": [
+            "SilverBullet"
+        ]
+    },
+    {
         "iconName": ":sioyek:",
         "appNames": [
             "sioyek"
@@ -3447,7 +3564,9 @@
     {
         "iconName": ":spark:",
         "appNames": [
-            "Spark Desktop"
+            "Spark Desktop",
+            "Spark",
+            "Spark Mail"
         ]
     },
     {
@@ -3512,6 +3631,12 @@
         ]
     },
     {
+        "iconName": ":strimr:",
+        "appNames": [
+            "Strimr"
+        ]
+    },
+    {
         "iconName": ":studio_3t:",
         "appNames": [
             "Studio 3T"
@@ -3543,6 +3668,18 @@
         ]
     },
     {
+        "iconName": ":superhuman:",
+        "appNames": [
+            "Superhuman"
+        ]
+    },
+    {
+        "iconName": ":superhuman_docs:",
+        "appNames": [
+            "Superhuman Docs"
+        ]
+    },
+    {
         "iconName": ":surfshark:",
         "appNames": [
             "Surfshark"
@@ -3552,6 +3689,12 @@
         "iconName": ":swift_playground:",
         "appNames": [
             "Swift Playground"
+        ]
+    },
+    {
+        "iconName": ":swiftcord:",
+        "appNames": [
+            "Swiftcord"
         ]
     },
     {
@@ -3572,7 +3715,8 @@
         "appNames": [
             "T3 Code",
             "T3 Code (Alpha)",
-            "T3 Code (Nightly)"
+            "T3 Code (Nightly)",
+            "T3 Code (Beta)"
         ]
     },
     {
@@ -3738,6 +3882,13 @@
         "iconName": ":timingapp:",
         "appNames": [
             "Timing"
+        ]
+    },
+    {
+        "iconName": ":tinycast:",
+        "appNames": [
+            "Tinycast",
+            "Tinycast Beta"
         ]
     },
     {
@@ -3919,6 +4070,12 @@
         "iconName": ":viber:",
         "appNames": [
             "Viber"
+        ]
+    },
+    {
+        "iconName": ":vidhub:",
+        "appNames": [
+            "VidHub"
         ]
     },
     {
@@ -4199,6 +4356,12 @@
         "appNames": [
             "Zed",
             "Zed Preview"
+        ]
+    },
+    {
+        "iconName": ":zellij:",
+        "appNames": [
+            "Zellij"
         ]
     },
     {
