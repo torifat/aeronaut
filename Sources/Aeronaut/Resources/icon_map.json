@@ -124,6 +124,13 @@
         ]
     },
     {
+        "iconName": ":aldente:",
+        "appNames": [
+            "AlDente",
+            "AlDente Pro"
+        ]
+    },
+    {
         "iconName": ":alfred:",
         "appNames": [
             "Alfred",
@@ -205,6 +212,13 @@
         ]
     },
     {
+        "iconName": ":app_anatomy:",
+        "appNames": [
+            "App Anatomy",
+            "AppAnatomy"
+        ]
+    },
+    {
         "iconName": ":app_eraser:",
         "appNames": [
             "App Eraser"
@@ -214,6 +228,12 @@
         "iconName": ":app_store:",
         "appNames": [
             "App Store"
+        ]
+    },
+    {
+        "iconName": ":appcleaner:",
+        "appNames": [
+            "AppCleaner"
         ]
     },
     {
@@ -264,6 +284,12 @@
         ]
     },
     {
+        "iconName": ":artcraft_launcher:",
+        "appNames": [
+            "ArtCraft Launcher"
+        ]
+    },
+    {
         "iconName": ":asana:",
         "appNames": [
             "Asana"
@@ -303,6 +329,12 @@
         "iconName": ":audio_midi_setup:",
         "appNames": [
             "Audio MIDI Setup"
+        ]
+    },
+    {
+        "iconName": ":aurral:",
+        "appNames": [
+            "Aurral"
         ]
     },
     {
@@ -370,6 +402,12 @@
         ]
     },
     {
+        "iconName": ":basilisk:",
+        "appNames": [
+            "Basilisk"
+        ]
+    },
+    {
         "iconName": ":battle_net:",
         "appNames": [
             "Battle.net"
@@ -413,9 +451,28 @@
         ]
     },
     {
+        "iconName": ":beszel:",
+        "appNames": [
+            "Beszel"
+        ]
+    },
+    {
         "iconName": ":betterbird:",
         "appNames": [
             "Betterbird"
+        ]
+    },
+    {
+        "iconName": ":bettermouse:",
+        "appNames": [
+            "BetterMouse"
+        ]
+    },
+    {
+        "iconName": ":bettersystemsettings:",
+        "appNames": [
+            "BetterSystemSettings",
+            "Better System Settings"
         ]
     },
     {
@@ -606,6 +663,15 @@
         ]
     },
     {
+        "iconName": ":cato_client:",
+        "appNames": [
+            "Cato*",
+            "CatoClient",
+            "Cato Client",
+            "Cato Networks Client"
+        ]
+    },
+    {
         "iconName": ":cc_switch:",
         "appNames": [
             "CC Switch"
@@ -695,6 +761,12 @@
         ]
     },
     {
+        "iconName": ":cleanuparr:",
+        "appNames": [
+            "Cleanuparr"
+        ]
+    },
+    {
         "iconName": ":click_up:",
         "appNames": [
             "ClickUp"
@@ -758,6 +830,13 @@
         "iconName": ":comet_browser:",
         "appNames": [
             "Comet"
+        ]
+    },
+    {
+        "iconName": ":companyportal:",
+        "appNames": [
+            "companyportal",
+            "portal"
         ]
     },
     {
@@ -830,7 +909,8 @@
     {
         "iconName": ":cursor:",
         "appNames": [
-            "Cursor"
+            "Cursor",
+            "Grok Build"
         ]
     },
     {
@@ -849,6 +929,15 @@
         "iconName": ":dash:",
         "appNames": [
             "Dash"
+        ]
+    },
+    {
+        "iconName": ":dashdot:",
+        "appNames": [
+            "dash.",
+            "Dash.",
+            "Dashdot",
+            "dashdot"
         ]
     },
     {
@@ -978,9 +1067,21 @@
         ]
     },
     {
+        "iconName": ":disk_drill:",
+        "appNames": [
+            "Disk Drill"
+        ]
+    },
+    {
         "iconName": ":disk_utility:",
         "appNames": [
             "Disk Utility"
+        ]
+    },
+    {
+        "iconName": ":dispatcharr:",
+        "appNames": [
+            "Dispatcharr"
         ]
     },
     {
@@ -1086,6 +1187,13 @@
         "iconName": ":eagle:",
         "appNames": [
             "Eagle"
+        ]
+    },
+    {
+        "iconName": ":eight:",
+        "appNames": [
+            "8",
+            "eight"
         ]
     },
     {
@@ -1211,6 +1319,13 @@
         ]
     },
     {
+        "iconName": ":five:",
+        "appNames": [
+            "5",
+            "five"
+        ]
+    },
+    {
         "iconName": ":flaresolverr:",
         "appNames": [
             "Flaresolverr"
@@ -1226,6 +1341,12 @@
         "iconName": ":flowjo:",
         "appNames": [
             "FlowJo"
+        ]
+    },
+    {
+        "iconName": ":flowvision:",
+        "appNames": [
+            "FlowVision"
         ]
     },
     {
@@ -1283,6 +1404,13 @@
             "Foundry VTT*",
             "Foundry Virtual Tabletop",
             "Foundry Virtual Tabletop*"
+        ]
+    },
+    {
+        "iconName": ":four:",
+        "appNames": [
+            "4",
+            "four"
         ]
     },
     {
@@ -1445,7 +1573,8 @@
         "appNames": [
             "Chromium",
             "Google Chrome",
-            "Google Chrome Canary"
+            "Google Chrome Canary",
+            "Thorium"
         ]
     },
     {
@@ -1555,6 +1684,18 @@
         ]
     },
     {
+        "iconName": ":holyarrs:",
+        "appNames": [
+            "Holyarrs"
+        ]
+    },
+    {
+        "iconName": ":homarr:",
+        "appNames": [
+            "Homarr"
+        ]
+    },
+    {
         "iconName": ":home:",
         "appNames": [
             "Home"
@@ -1571,13 +1712,18 @@
         "appNames": [
             "brew-browser",
             "WailBrew",
-            "TapHouse",
             "Cork",
             "Homebrew",
             "Brewer X",
             "Applite",
             "BrewMate",
             "Brewlet"
+        ]
+    },
+    {
+        "iconName": ":homebridge:",
+        "appNames": [
+            "Homebridge"
         ]
     },
     {
@@ -1596,6 +1742,13 @@
         "iconName": ":hyperkey:",
         "appNames": [
             "Hyperkey"
+        ]
+    },
+    {
+        "iconName": ":i2p:",
+        "appNames": [
+            "i2p",
+            "i2pd"
         ]
     },
     {
@@ -1760,9 +1913,9 @@
         ]
     },
     {
-        "iconName": ":jellyseer:",
+        "iconName": ":jellyseerr:",
         "appNames": [
-            "Jellyseer"
+            "Jellyseerr"
         ]
     },
     {
@@ -2037,6 +2190,12 @@
         ]
     },
     {
+        "iconName": ":lunar:",
+        "appNames": [
+            "Lunar"
+        ]
+    },
+    {
         "iconName": ":maccy_clip:",
         "appNames": [
             "Maccy"
@@ -2241,6 +2400,13 @@
         ]
     },
     {
+        "iconName": ":microsoft_onenote:",
+        "appNames": [
+            "Microsoft OneNote",
+            "OneNote"
+        ]
+    },
+    {
         "iconName": ":microsoft_outlook:",
         "appNames": [
             "Microsoft Outlook"
@@ -2312,6 +2478,12 @@
         "iconName": ":mole:",
         "appNames": [
             "Mole"
+        ]
+    },
+    {
+        "iconName": ":molotov:",
+        "appNames": [
+            "Molotov"
         ]
     },
     {
@@ -2432,6 +2604,12 @@
         ]
     },
     {
+        "iconName": ":neon_vision_editor:",
+        "appNames": [
+            "Neon Vision Editor"
+        ]
+    },
+    {
         "iconName": ":neovide:",
         "appNames": [
             "Neovide",
@@ -2484,6 +2662,12 @@
         ]
     },
     {
+        "iconName": ":nginx_proxy_manager:",
+        "appNames": [
+            "Nginx Proxy Manager"
+        ]
+    },
+    {
         "iconName": ":nicotine_plus:",
         "appNames": [
             "Nicotine+"
@@ -2494,6 +2678,13 @@
         "appNames": [
             "Nimble Commander",
             "NimbleCommander-Unsigned"
+        ]
+    },
+    {
+        "iconName": ":nine:",
+        "appNames": [
+            "9",
+            "nine"
         ]
     },
     {
@@ -2591,13 +2782,21 @@
     {
         "iconName": ":obsstudio:",
         "appNames": [
-            "OBS"
+            "OBS",
+            "OBS Studio"
         ]
     },
     {
         "iconName": ":ollama:",
         "appNames": [
             "Ollama"
+        ]
+    },
+    {
+        "iconName": ":omarchy:",
+        "appNames": [
+            "Omarchy",
+            "omarchy"
         ]
     },
     {
@@ -2616,6 +2815,13 @@
         "iconName": ":omniroute:",
         "appNames": [
             "OmniRoute"
+        ]
+    },
+    {
+        "iconName": ":one:",
+        "appNames": [
+            "1",
+            "one"
         ]
     },
     {
@@ -2688,6 +2894,12 @@
         ]
     },
     {
+        "iconName": ":opentubex:",
+        "appNames": [
+            "OpenTubeX"
+        ]
+    },
+    {
         "iconName": ":openvpn_connect:",
         "appNames": [
             "OpenVPN Connect"
@@ -2706,9 +2918,21 @@
         ]
     },
     {
+        "iconName": ":orca:",
+        "appNames": [
+            "Orca"
+        ]
+    },
+    {
         "iconName": ":orcaslicer:",
         "appNames": [
             "OrcaSlicer"
+        ]
+    },
+    {
+        "iconName": ":orchard:",
+        "appNames": [
+            "Orchard"
         ]
     },
     {
@@ -2761,6 +2985,12 @@
         "appNames": [
             "Pages",
             "Pages 文稿"
+        ]
+    },
+    {
+        "iconName": ":pale_moon:",
+        "appNames": [
+            "Pale Moon"
         ]
     },
     {
@@ -2908,7 +3138,8 @@
     {
         "iconName": ":pihole:",
         "appNames": [
-            "Pi-hole Remote"
+            "Pi-hole Remote",
+            "Pi-hole"
         ]
     },
     {
@@ -2984,6 +3215,12 @@
         "iconName": ":pomodone:",
         "appNames": [
             "PomoDone App"
+        ]
+    },
+    {
+        "iconName": ":portainer:",
+        "appNames": [
+            "Portainer"
         ]
     },
     {
@@ -3151,6 +3388,13 @@
         "appNames": [
             "QQ音乐",
             "QQMusic"
+        ]
+    },
+    {
+        "iconName": ":qspace_pro:",
+        "appNames": [
+            "QSpace Pro",
+            "QSpace"
         ]
     },
     {
@@ -3325,6 +3569,18 @@
         ]
     },
     {
+        "iconName": ":roga:",
+        "appNames": [
+            "Roga"
+        ]
+    },
+    {
+        "iconName": ":router:",
+        "appNames": [
+            "Router"
+        ]
+    },
+    {
         "iconName": ":royaltsx:",
         "appNames": [
             "Royal TSX"
@@ -3353,6 +3609,13 @@
         "iconName": ":rustdesk:",
         "appNames": [
             "RustDesk"
+        ]
+    },
+    {
+        "iconName": ":rustyfiles:",
+        "appNames": [
+            "Rustyfiles",
+            "rustyfiles"
         ]
     },
     {
@@ -3413,6 +3676,12 @@
         ]
     },
     {
+        "iconName": ":seerr:",
+        "appNames": [
+            "Seerr"
+        ]
+    },
+    {
         "iconName": ":sequel_ace:",
         "appNames": [
             "Sequel Ace"
@@ -3437,6 +3706,13 @@
         ]
     },
     {
+        "iconName": ":seven:",
+        "appNames": [
+            "7",
+            "seven"
+        ]
+    },
+    {
         "iconName": ":sf_symbols:",
         "appNames": [
             "SF Symbols",
@@ -3457,6 +3733,12 @@
             "Shortcuts",
             "Команди",
             "Команды"
+        ]
+    },
+    {
+        "iconName": ":shottr:",
+        "appNames": [
+            "Shottr"
         ]
     },
     {
@@ -3496,9 +3778,22 @@
         ]
     },
     {
+        "iconName": ":six:",
+        "appNames": [
+            "6",
+            "six"
+        ]
+    },
+    {
         "iconName": ":sketch:",
         "appNames": [
             "Sketch"
+        ]
+    },
+    {
+        "iconName": ":skills_manager:",
+        "appNames": [
+            "skills-manager"
         ]
     },
     {
@@ -3511,6 +3806,13 @@
         "iconName": ":slack:",
         "appNames": [
             "Slack"
+        ]
+    },
+    {
+        "iconName": ":slskd:",
+        "appNames": [
+            "Slskd",
+            "slskd"
         ]
     },
     {
@@ -3590,13 +3892,91 @@
     {
         "iconName": ":spotify:",
         "appNames": [
-            "Spotify"
+            "Spotify",
+            "Spotifast"
         ]
     },
     {
         "iconName": ":spotlight:",
         "appNames": [
             "Spotlight"
+        ]
+    },
+    {
+        "iconName": ":squircle:",
+        "appNames": [
+            "squircle",
+            "square"
+        ]
+    },
+    {
+        "iconName": ":squircle_eight:",
+        "appNames": [
+            "squircle_8",
+            "squircle_eight"
+        ]
+    },
+    {
+        "iconName": ":squircle_five:",
+        "appNames": [
+            "squircle_5",
+            "squircle_five"
+        ]
+    },
+    {
+        "iconName": ":squircle_four:",
+        "appNames": [
+            "squircle_4",
+            "squircle_four"
+        ]
+    },
+    {
+        "iconName": ":squircle_nine:",
+        "appNames": [
+            "squircle_9",
+            "squircle_nine"
+        ]
+    },
+    {
+        "iconName": ":squircle_one:",
+        "appNames": [
+            "squircle_1",
+            "squircle_one"
+        ]
+    },
+    {
+        "iconName": ":squircle_seven:",
+        "appNames": [
+            "squircle_7",
+            "squircle_seven"
+        ]
+    },
+    {
+        "iconName": ":squircle_six:",
+        "appNames": [
+            "squircle_6",
+            "squircle_six"
+        ]
+    },
+    {
+        "iconName": ":squircle_three:",
+        "appNames": [
+            "squircle_3",
+            "squircle_three"
+        ]
+    },
+    {
+        "iconName": ":squircle_two:",
+        "appNames": [
+            "squircle_2",
+            "squircle_two"
+        ]
+    },
+    {
+        "iconName": ":squircle_zero:",
+        "appNames": [
+            "squircle_0",
+            "squircle_zero"
         ]
     },
     {
@@ -3622,6 +4002,13 @@
         "iconName": ":stocks:",
         "appNames": [
             "Stocks"
+        ]
+    },
+    {
+        "iconName": ":stream_deck:",
+        "appNames": [
+            "Stream Deck",
+            "Elgato Stream Deck"
         ]
     },
     {
@@ -3738,6 +4125,12 @@
         ]
     },
     {
+        "iconName": ":tablepro:",
+        "appNames": [
+            "Tablepro"
+        ]
+    },
+    {
         "iconName": ":tailscale:",
         "appNames": [
             "Tailscale"
@@ -3747,6 +4140,13 @@
         "iconName": ":tana:",
         "appNames": [
             "Tana"
+        ]
+    },
+    {
+        "iconName": ":taphouse:",
+        "appNames": [
+            "Taphouse",
+            "TapHouse"
         ]
     },
     {
@@ -3825,6 +4225,13 @@
         "appNames": [
             "Microsoft To Do",
             "Things"
+        ]
+    },
+    {
+        "iconName": ":three:",
+        "appNames": [
+            "3",
+            "three"
         ]
     },
     {
@@ -3971,6 +4378,12 @@
         ]
     },
     {
+        "iconName": ":transnomino:",
+        "appNames": [
+            "Transnomino"
+        ]
+    },
+    {
         "iconName": ":trello:",
         "appNames": [
             "Trello"
@@ -3987,6 +4400,12 @@
         "iconName": ":tuple:",
         "appNames": [
             "Tuple"
+        ]
+    },
+    {
+        "iconName": ":turbofieldfare:",
+        "appNames": [
+            "TurboFieldfare"
         ]
     },
     {
@@ -4008,6 +4427,13 @@
         "appNames": [
             "Tweetbot",
             "Twitter"
+        ]
+    },
+    {
+        "iconName": ":two:",
+        "appNames": [
+            "2",
+            "two"
         ]
     },
     {
@@ -4147,6 +4573,12 @@
         ]
     },
     {
+        "iconName": ":waterfox:",
+        "appNames": [
+            "Waterfox"
+        ]
+    },
+    {
         "iconName": ":waves_central:",
         "appNames": [
             "Waves Central"
@@ -4231,6 +4663,12 @@
         ]
     },
     {
+        "iconName": ":wifiman_desktop:",
+        "appNames": [
+            "WiFiman Desktop"
+        ]
+    },
+    {
         "iconName": ":windows_app:",
         "appNames": [
             "Windows App"
@@ -4287,9 +4725,22 @@
         ]
     },
     {
+        "iconName": ":xquartz:",
+        "appNames": [
+            "XQuartz"
+        ]
+    },
+    {
         "iconName": ":yaak:",
         "appNames": [
             "Yaak"
+        ]
+    },
+    {
+        "iconName": ":yab:",
+        "appNames": [
+            "yab",
+            "Yab"
         ]
     },
     {
@@ -4352,6 +4803,13 @@
         ]
     },
     {
+        "iconName": ":zalando:",
+        "appNames": [
+            "Zalando",
+            "Zalando*"
+        ]
+    },
+    {
         "iconName": ":zed:",
         "appNames": [
             "Zed",
@@ -4376,6 +4834,13 @@
         "iconName": ":zeplin:",
         "appNames": [
             "Zeplin"
+        ]
+    },
+    {
+        "iconName": ":zero:",
+        "appNames": [
+            "0",
+            "zero"
         ]
     },
     {
