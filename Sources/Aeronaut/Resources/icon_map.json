@@ -379,7 +379,8 @@
     {
         "iconName": ":balena_etcher:",
         "appNames": [
-            "balenaEtcher"
+            "balenaEtcher",
+            "Etcher"
         ]
     },
     {
@@ -426,6 +427,13 @@
         ]
     },
     {
+        "iconName": ":bb:",
+        "appNames": [
+            "bb",
+            "bb Nightly"
+        ]
+    },
+    {
         "iconName": ":bbedit:",
         "appNames": [
             "BBEdit"
@@ -457,6 +465,12 @@
         ]
     },
     {
+        "iconName": ":better_stickies:",
+        "appNames": [
+            "Better Stickies"
+        ]
+    },
+    {
         "iconName": ":betterbird:",
         "appNames": [
             "Betterbird"
@@ -466,6 +480,12 @@
         "iconName": ":bettermouse:",
         "appNames": [
             "BetterMouse"
+        ]
+    },
+    {
+        "iconName": ":bettershot:",
+        "appNames": [
+            "BetterShot"
         ]
     },
     {
@@ -870,6 +890,12 @@
         ]
     },
     {
+        "iconName": ":cra:",
+        "appNames": [
+            "Cra"
+        ]
+    },
+    {
         "iconName": ":craft:",
         "appNames": [
             "Craft"
@@ -1257,7 +1283,8 @@
         "appNames": [
             "Feishu",
             "飞书",
-            "飞书会议"
+            "飞书会议",
+            "Lark Helper"
         ]
     },
     {
@@ -1400,9 +1427,7 @@
     {
         "iconName": ":foundry_vtt:",
         "appNames": [
-            "Foundry VTT",
             "Foundry VTT*",
-            "Foundry Virtual Tabletop",
             "Foundry Virtual Tabletop*"
         ]
     },
@@ -1994,6 +2019,13 @@
         ]
     },
     {
+        "iconName": ":kero:",
+        "appNames": [
+            "Kero",
+            "kero"
+        ]
+    },
+    {
         "iconName": ":keyboard_maestro:",
         "appNames": [
             "Keyboard Maestro"
@@ -2022,6 +2054,13 @@
         "iconName": ":kicad:",
         "appNames": [
             "KiCad"
+        ]
+    },
+    {
+        "iconName": ":kiri:",
+        "appNames": [
+            "Kiri",
+            "kiri"
         ]
     },
     {
@@ -2225,6 +2264,12 @@
             "macshot",
             "macshot.app",
             "MacShot"
+        ]
+    },
+    {
+        "iconName": ":macterm:",
+        "appNames": [
+            "Macterm"
         ]
     },
     {
@@ -2475,6 +2520,12 @@
         ]
     },
     {
+        "iconName": ":mkvtoolnix:",
+        "appNames": [
+            "MKVToolNix"
+        ]
+    },
+    {
         "iconName": ":mole:",
         "appNames": [
             "Mole"
@@ -2589,6 +2640,12 @@
         "iconName": ":native_instruments:",
         "appNames": [
             "Native Access"
+        ]
+    },
+    {
+        "iconName": ":nault:",
+        "appNames": [
+            "Nault"
         ]
     },
     {
@@ -2818,6 +2875,13 @@
         ]
     },
     {
+        "iconName": ":omniwm:",
+        "appNames": [
+            "OmniWM",
+            "omniwm"
+        ]
+    },
+    {
         "iconName": ":one:",
         "appNames": [
             "1",
@@ -2946,6 +3010,13 @@
         "iconName": ":osaurus:",
         "appNames": [
             "Osaurus"
+        ]
+    },
+    {
+        "iconName": ":otel_desktop_viewer:",
+        "appNames": [
+            "OTel Desktop Viewer",
+            "otel-desktop-viewer"
         ]
     },
     {
@@ -3271,6 +3342,12 @@
         ]
     },
     {
+        "iconName": ":processing:",
+        "appNames": [
+            "Processing"
+        ]
+    },
+    {
         "iconName": ":proton_authenticator:",
         "appNames": [
             "Authenticator",
@@ -3587,6 +3664,12 @@
         ]
     },
     {
+        "iconName": ":rscode:",
+        "appNames": [
+            "RSCode"
+        ]
+    },
+    {
         "iconName": ":rstudio:",
         "appNames": [
             "RStudio"
@@ -3849,6 +3932,13 @@
         "iconName": ":sonarr:",
         "appNames": [
             "Sonarr"
+        ]
+    },
+    {
+        "iconName": ":soulseek:",
+        "appNames": [
+            "seeleseek",
+            "SoulseekQt"
         ]
     },
     {
@@ -4295,7 +4385,8 @@
         "iconName": ":tinycast:",
         "appNames": [
             "Tinycast",
-            "Tinycast Beta"
+            "Tinycast Beta",
+            "Tinycast (Settings)"
         ]
     },
     {
@@ -4805,7 +4896,6 @@
     {
         "iconName": ":zalando:",
         "appNames": [
-            "Zalando",
             "Zalando*"
         ]
     },
